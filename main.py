@@ -8,6 +8,7 @@ standard-library modules and pre-baked glyph bitmaps in assets/fonts.bin.
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 
 from news_data import BOTTOM_GLOBAL, LEAD_STORIES, SECTIONS, Story
@@ -349,7 +350,8 @@ def render_broadsheet(out_path: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Render 6 Dec 2026 world news broadsheet PNG.")
-    parser.add_argument("--out", default="/output/entry.png", help="Output PNG path (default: /output/entry.png)")
+    default_out = str(Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")) / "entry.png")
+    parser.add_argument("--out", default=default_out, help="Output PNG path")
     args = parser.parse_args()
     render_broadsheet(Path(args.out))
 
