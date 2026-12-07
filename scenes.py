@@ -247,7 +247,7 @@ def scene_beirut(c: Canvas, x: int, y: int, w: int, h: int) -> None:
         c.fill_circle(fx, fy, 4, GOLD)
         c.draw_line(fx, fy, fx + 5, fy - 14, AMBER, 1.4)
     c.fill_rect(x, y + h - 8, w, 8, (18, 20, 26))
-    c.draw_text(x + 4, y + 2, "BEIRUT DAY 5", "micro_b", GOLD)
+    c.draw_text(x + 4, y + 2, "BEIRUT DAY 6", "micro_b", GOLD)
     _frame(c, x, y, w, h)
 
 

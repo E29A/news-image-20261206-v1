@@ -47,7 +47,7 @@ WHITE: Color = (252, 250, 246)
 def draw_masthead(c: Canvas) -> None:
     """Render top broadsheet edition bar, title, and metadata strip."""
     c.fill_rect(8, 6, WIDTH - 16, 17, INK)
-    c.draw_text(14, 9, "SUNDAY, 6 DECEMBER 2026  •  04:15 UTC EDITION", "tag", WHITE)
+    c.draw_text(14, 9, "SUNDAY, 6 DECEMBER 2026  •  FINAL EDITION", "tag", WHITE)
     c.draw_text(
         WIDTH - 14,
         9,
@@ -65,8 +65,8 @@ def draw_masthead(c: Canvas) -> None:
 
     c.draw_rect(WIDTH - 144, 27, 136, 30, INK, 1)
     c.fill_rect(WIDTH - 143, 28, 134, 12, NAVY)
-    c.draw_text(WIDTH - 76, 29, "REFRESH POLICY", "micro_b", WHITE, align="center")
-    c.draw_text(WIDTH - 76, 43, "[REFRESH] >7 DEC 08 WITA", "micro_b", CRIMSON, align="center")
+    c.draw_text(WIDTH - 76, 29, "FINAL REFRESH", "micro_b", WHITE, align="center")
+    c.draw_text(WIDTH - 76, 43, "UPDATED 7 DEC 08:10 WITA", "micro_b", CRIMSON, align="center")
 
     c.draw_text(WIDTH // 2, 23, "THE WORLD IN ONE DAY", "masthead", INK, align="center")
 
@@ -261,8 +261,8 @@ def draw_columns(c: Canvas) -> None:
         c.draw_text(x + 42, y + 18, "Active 6 Dec UTC day event", "micro", MUTED)
         c.draw_pill(x + 6, y + 32, "3-5 DEC", "micro_b", (56, 66, 82), WHITE, pad_x=3, pad_y=1)
         c.draw_text(x + 48, y + 32, "Carry-over dated to original day", "micro", MUTED)
-        c.draw_pill(x + 6, y + 46, "REFRESH", "micro_b", AMBER_BG, WHITE, pad_x=3, pad_y=1)
-        c.draw_text(x + 54, y + 46, "Live: refresh >7 Dec 08:00 WITA", "micro", CRIMSON)
+        c.draw_pill(x + 6, y + 46, "FINAL", "micro_b", AMBER_BG, WHITE, pad_x=3, pad_y=1)
+        c.draw_text(x + 42, y + 46, "Refreshed after 6 Dec UTC day closed", "micro", CRIMSON)
         if box_h >= 72:
             c.draw_text(x + 6, y + 61, "No unconfirmed figures; stdlib deterministic.", "micro", MUTED)
 
@@ -284,11 +284,11 @@ def draw_columns(c: Canvas) -> None:
         c.fill_rect(x, y + 2, w, box_h, CARD_BG)
         c.draw_rect(x, y + 2, w, box_h, INK, 1)
         c.fill_rect(x, y + 2, w, 3, CRIMSON)
-        c.draw_text(x + 6, y + 8, "COVERAGE AT A GLANCE (04:15 UTC)", "tag", INK)
+        c.draw_text(x + 6, y + 8, "COVERAGE AT A GLANCE (FINAL)", "tag", INK)
         c.draw_text(x + 6, y + 21, "• 40 verified stories across 11 global regions", "micro", MUTED)
         c.draw_text(x + 6, y + 32, "• 3 lead dispatches + 15 editorial scenes", "micro", MUTED)
         if box_h >= 56:
-            c.draw_text(x + 6, y + 43, "• 8 live [REFRESH] items flagged for 7 Dec", "micro", CRIMSON)
+            c.draw_text(x + 6, y + 43, "• 8 developing items refreshed to final", "micro", CRIMSON)
 
 
 def draw_bottom_strip(c: Canvas) -> None:

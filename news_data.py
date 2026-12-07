@@ -1,7 +1,7 @@
-"""Verified world news dataset for Sunday, 6 December 2026 (04:15 UTC edition).
+"""Verified world news dataset for Sunday, 6 December 2026 (final edition).
 
-40 stories across 11 regions, with explicit event dates, reputable sources,
-and [REFRESH] markers on developing 6 Dec UTC events.
+40 stories across 11 regions, with explicit event dates and reputable
+sources, refreshed after the 6 Dec UTC news day closed.
 """
 
 from __future__ import annotations
@@ -24,33 +24,33 @@ LEAD_STORIES: list[dict] = [
         "id": "L1",
         "region": "MIDDLE EAST & GULF",
         "date_tag": "4-6 DEC",
-        "refresh": True,
-        "headline": "Hormuz Tankers Ablaze; US F-16 Down Near Oman",
+        "refresh": False,
+        "headline": "Iran Says 5 Tankers Burned; US Probes F-16 Loss",
         "bullets": [
-            "IRGC reports 5 tankers hit by explosions/fire in Strait of Hormuz amid US-Iran friction (5-6 Dec) [ToI / Al Jazeera]",
-            "US F-16 crashes off Oman (4 Dec); pilot ejects, rescued by unmanned drone boat; cause probed [Guardian / CBS]",
+            "IRGC says 5 tankers exploded/caught fire east of Hormuz during transfers (5 Dec); AP could not verify [AP / Al Jazeera]",
+            "US F-16 down near Oman (4 Dec); pilot rescued by drone boat; friendly-fire probe reported [NYT / CNN]",
         ],
     },
     {
         "id": "L2",
         "region": "GLOBAL DIPLOMACY",
         "date_tag": "5-6 DEC",
-        "refresh": True,
-        "headline": "24th Doha Forum Opens Amid US-Iran & Gaza Impasse",
+        "refresh": False,
+        "headline": "Doha Forum Closes With No US-Iran Exit",
         "bullets": [
-            "~6,750 delegates from 126 nations meet; UN chief Guterres slams UNSC paralysis & Gaza toll (5-6 Dec) [UN / Arab News]",
-            "Iran FM Araghchi sets 7 terms for US talks; MI6 chief warns of AI & cognitive threats [MEE / Guardian]",
+            "~6,750 delegates from 126 nations; Guterres condemns Gaza 'collective punishment' (5-6 Dec) [AP / UN]",
+            "Araghchi: 7 conditions to reopen Hormuz, war could spiral; MI6 warns of 2027 'un-peace' [AP / WSJ]",
         ],
     },
     {
         "id": "L3",
         "region": "SOUTH ASIA",
-        "date_tag": "4-5 DEC",
+        "date_tag": "4-6 DEC",
         "refresh": False,
-        "headline": "Balochistan Reko Diq Mine Siege Kills 8 Hostages",
+        "headline": "Reko Diq Siege Kills 9; Barrick Halts Mine",
         "bullets": [
-            "BLF militants raid Barrick copper-gold camp (4-5 Dec); 8 hostages (1 Australian, 2 S. African, 5 Pakistani) & 1 soldier die [The Hindu / Al Jazeera]",
-            "Security forces neutralize attackers; Australia PM Albanese condemns attack [Guardian]",
+            "BLF raid on Barrick camp kills 8 (1 Australian, 2 S. African, 5 Pakistani) plus 1 soldier [CNN / AP]",
+            "All 7 attackers killed, 1,693 rescued; operations suspended, Pakistan blames India [CNN]",
         ],
     },
 ]
@@ -67,26 +67,24 @@ SECTIONS: dict[str, list[Story]] = {
         ),
         Story(
             "Middle East & Gulf",
-            "5-6 DEC",
-            "Lebanon: Beirut Clashes Enter Day 5",
-            "Hezbollah supporters clash with army over referral of explosives case to judiciary.",
-            "Al Jazeera / The Hindu",
-            refresh=True,
+            "6 DEC",
+            "Lebanon: Beirut Protests Enter Day 6",
+            "Hezbollah backers block airport road; PM says 80+ security personnel hurt since 1 Dec.",
+            "AFP / Al Jazeera",
         ),
         Story(
             "Middle East & Gulf",
             "6 DEC",
-            "Israel: Coalition Deadline Looms Today",
-            "Yashar's Gadi Eisenkot faces Dec 6 deadline in UTJ talks to unseat PM Netanyahu.",
-            "Al Jazeera / BSS",
-            refresh=True,
+            "Israel: Eisenkot to Present Emergency Govt",
+            "Tells Herzog before midnight mandate expiry; UTJ deal unresolved, Knesset vote next.",
+            "Reuters / AP",
         ),
         Story(
             "Middle East & Gulf",
-            "5 DEC",
-            "Yemen: UN Warns on Aid Funding Gap",
-            "UN agencies warn budget shortfalls threaten lifesaving services for millions.",
-            "UN / OCHA",
+            "6 DEC",
+            "Gaza: Israel Kills Hamas Military Chief",
+            "Overnight Gaza City strike kills Nafez Sabih, Hamas confirms; 6 dead in total.",
+            "Reuters / The Times",
         ),
     ],
     "SOUTH ASIA": [
@@ -109,10 +107,9 @@ SECTIONS: dict[str, list[Story]] = {
         Story(
             "Sub-Saharan Africa",
             "5-6 DEC",
-            "DR Congo: Fighting Near Uvira Displaces",
-            "FARDC clashes with Kabila-led FRN rebels near Uvira drive refugees into Burundi.",
-            "Al Jazeera / AA",
-            refresh=True,
+            "DR Congo: FRN Advance Nears Uvira",
+            "Contact Group urges halt; 1,725+ crossed into Burundi, families flee toward Uvira.",
+            "Al Jazeera / IRC",
         ),
         Story(
             "Sub-Saharan Africa",
@@ -183,10 +180,10 @@ SECTIONS: dict[str, list[Story]] = {
         ),
         Story(
             "Southeast Asia",
-            "5 DEC",
-            "Indonesia: 20 Yrs Since Pangandaran",
-            "UNESCO & BMKG wrap up Tsunami Ready drills marking 20 years after 2006 quake.",
-            "UNESCO / BMKG",
+            "4-5 DEC",
+            "Indonesia: Papua Unrest Kills 62",
+            "Police: 69 injured, 11,111 displaced; 39 dead in Wamena after anniversary unrest.",
+            "Reuters / AP",
         ),
     ],
     "WESTERN & CENTRAL EUROPE": [
@@ -206,10 +203,10 @@ SECTIONS: dict[str, list[Story]] = {
         ),
         Story(
             "Western Europe",
-            "NOV/5 DEC",
-            "Spain: PP-Vox Shift Unseats Sanchez",
-            "Fallout widens after conservative-far right majority wins lower house in election.",
-            "TBS",
+            "29 NOV",
+            "Spain: PP-Vox Win 184-Seat Majority",
+            "PP 132 + Vox 52 seats; Sanchez caretaker PM, Congress convenes 23 Dec.",
+            "Reuters",
         ),
         Story(
             "Western Europe",
@@ -269,18 +266,16 @@ SECTIONS: dict[str, list[Story]] = {
         Story(
             "North America",
             "6 DEC",
-            "US Markets: 23/5 Trading Starts Tonight",
-            "Nasdaq & NYSE Arca launch 23-hour weekday equity trading Sunday 21:00 ET.",
-            "Sidley / Morgan Lewis",
-            refresh=True,
+            "US Markets: 23/5 Trading Begins Tonight",
+            "Nasdaq, NYSE Arca + 3 venues open Sun 21:00 ET for 23-hour weekday trading.",
+            "Sidley / Barron's",
         ),
         Story(
             "North America",
             "6 DEC",
-            "US Weather: South Floods & CA Storms",
-            "NWS issues Flood Watch for TN/VA/NC as heavy rains & atmospheric rivers hit US.",
-            "TEMA / Guardian",
-            refresh=True,
+            "US South: Flood & Tornado Watches",
+            "Flood Watch E. TN/SW VA/SW NC, 2-3in rain (local 5in); tornado watch near Knoxville.",
+            "NWS / WVLT",
         ),
         Story(
             "North America",
@@ -339,10 +334,9 @@ BOTTOM_GLOBAL: list[Story] = [
     ),
     Story(
         "Global Sport",
-        "6 DEC",
-        "F1 Abu Dhabi Finale; CFP; Man Utd 3-1",
-        "F1 finale runs today (Hadjar pole 5 Dec); CFP 12-team bracket today; Utd beat Coventry 3-1.",
-        "Arab News / SportsBank",
-        refresh=True,
+        "5-6 DEC",
+        "Verstappen Wins Abu Dhabi; CFP Field Set",
+        "Verstappen beats Piastri in Abu Dhabi; CFP byes: Georgia, Utah, Notre Dame, Wake Forest. Utd 3-1 Coventry.",
+        "Formula 1 / Reuters / ESPN",
     ),
 ]
